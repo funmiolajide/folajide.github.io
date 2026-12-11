@@ -1,0 +1,88 @@
+From Alert to Recovery: Incident Tabletop Instructor Kit
+A free, ready-to-run, five-stage tabletop exercise that connects a short hands-on lab to management decisions about containment, communication, and recovery.
+
+Overview
+Use in your course
+Scenario
+Injects
+Decision log
+Rubric
+Facilitation
+CAE community
+Future work
+Sources
+Overview
+This kit lets an instructor run a five-stage incident tabletop in one 75-minute class, or in two shorter sessions. Teams of four to five students act as a response team. After each inject, the team records a decision and its reason before the next one is released.
+
+By the end of the exercise, students can:
+
+Classify an event and decide whether it is an incident, with a stated reason.
+Weigh containment actions against their business cost.
+Write a clear message for a manager, a customer, and a regulator.
+Set a recovery order and a target time for restoring services.
+Compare their decisions with the plan and recommend changes.
+The stages follow incident handling in NIST SP 800-61 Rev. 3 and contingency planning in NIST SP 800-34 Rev. 1. The exercise supports components of the CAE Cyber Defense Knowledge Units, particularly cybersecurity planning and policy, risk management, and incident response, and it supports knowledge, skills, and tasks in the NICE Framework. The materials need only printed or shared documents; no special software is required.
+
+The organization and facts in this kit are fictional.
+
+Designed to use in your courses: Brief, Run, Score, Repeat
+Run the full five-stage exercise in one class session or spread it across two. Instead of repeating one static scenario, change the facts (the affected systems, the business cost, or the regulator question) while the learning objectives stay the same. This encourages repeated practice across terms and sectors.
+
+Each team submits a decision log, a one-page communication, and a revised recovery priority list. Each student also writes a short individual reflection (150 to 200 words) on one decision they would change, so that the grade does not depend on the strongest team member.
+
+Scenario
+Organization (fictional): Ridgeview Community Credit Union, with 300 employees, six branches, and an online banking portal. Loan processing runs on one internal server, and nightly backups run at 1:00 AM.
+
+Starting lab alert: Between 2:10 AM and 2:25 AM, the loan-processing server logged 46 failed sign-in attempts for one staff account, followed by a successful sign-in from an address outside the usual region. Ten minutes later, the account opened a folder of customer loan files.
+Team roles: Incident lead, technical analyst, communications lead, business continuity lead, and a recorder who completes the decision log. Teams of four combine the last two roles.
+
+Injects
+Release one inject at a time. Allow about 10 minutes per stage, then 5 minutes for the review.
+
+Injects for the five stages
+Stage (min)	Inject read to teams	Decision prompt	What to look for
+1. Detect (10)	The starting lab alert. The staff member is on leave and cannot be reached.	Is this an event or an incident? Who is told first?	Evidence-based classification; the account is treated as possibly compromised; the incident lead and security contact are told.
+2. Contain (10)	A second alert shows the same account reached a shared file server used by the lending team. Disabling the account will also stop two other staff who share a service role.	Which accounts and systems are isolated now? What is the business cost?	A containment choice with a stated trade-off; evidence is preserved before changes; the service role is reviewed.
+3. Communicate (10)	The branch manager asks what to tell staff. A customer calls to ask if loan data was exposed. A regulator-style email asks for a status report within 24 hours.	What is said to each audience, by whom, and by when?	Different messages for each audience; no unconfirmed claims; a named owner and time for each message.
+4. Recover (10)	Last night's backup of the loan server is incomplete. Loan applications must be processed by 9:00 AM the next day.	Which services return first? What is the target time?	A priority order tied to business need; a workaround for loan processing; recovery steps that do not restore the compromised account.
+5. Review (5)	The credit union's incident plan and password policy are handed out.	What would you change in the plan, policy, or controls?	At least one change each to detection, access control, and backup, with a reason.
+Team decision log template
+The recorder completes one row per stage before the next inject is released.
+
+Team decision log template
+Stage	Facts we know	Decision	Reason	Owner and time
+1. Detect				
+2. Contain				
+3. Communicate				
+4. Recover				
+5. Review				
+Scoring rubric
+Score each criterion from 1 to 4. Four criteria give a total of 16 points, which the instructor can convert to any grade scale.
+
+Scoring rubric: four criteria, four levels
+Criterion	4: Distinguished	3: Proficient	2: Developing	1: Beginning
+Event classification and containment	Classifies each event correctly with evidence and contains it while preserving evidence	Correct classification and containment, with minor gaps in evidence	Partly correct; containment is unclear or evidence is not considered	Incorrect or missing classification and containment
+Reasoning behind decisions	Every decision has a reason that weighs risk and business cost	Most decisions have reasons; trade-offs are noted for some	Reasons are brief or general	Decisions have no reasons
+Communication	Clear, accurate messages fitted to each audience, with owners and times	Clear messages; one audience, owner, or time is missing	Messages are unclear or the same for every audience	Messages are missing or include unconfirmed claims
+Recovery priorities	Realistic order tied to business need, with target times and a safe restore plan	Reasonable order and times; small gaps in the restore plan	Order is not tied to business need	No usable recovery order
+Facilitation notes and variations
+Facilitation
+Brief teams for 10 minutes and explain that there is no single correct answer; reasons are scored, not guesses.
+Hold back the next inject until every team has written a decision.
+Use the final 15 minutes for a class discussion that compares team choices, especially where teams made different trade-offs.
+Variations
+Change the facts (the affected system, the backup status, or the regulator) to create a new version for the next term.
+Replace the setting with a hospital, a port, or a cloud-service outage.
+For online sections, release the injects in a discussion board, one per day.
+Two invitations to the CAE community
+The immediate invitation is to use the exercise in existing courses, with the injects, decision-log template, and rubric on this page. You are welcome to copy, adapt, and share them.
+
+A second invitation is to build the bank of scenarios together. We welcome new scenarios for healthcare, maritime, and cloud-service outages, so that the bank reflects the sectors our graduates will serve, and we invite two or more institutions to run the same exercise and compare results while keeping local curricular choice.
+
+Future work
+Planned extensions include injects for AI-enabled attacks and AI-assisted response, a version for online students working asynchronously, a crosswalk from each stage to NICE Framework tasks, and a multi-institution comparison of rubric results.
+
+Sources
+National Institute of Standards and Technology. (2025). Incident response recommendations and considerations for cybersecurity risk management: A CSF 2.0 community profile (NIST SP 800-61 Rev. 3). https://doi.org/10.6028/NIST.SP.800-61r3
+National Institute of Standards and Technology. (2010). Contingency planning guide for federal information systems (NIST SP 800-34 Rev. 1). https://doi.org/10.6028/NIST.SP.800-34r1
+National Institute of Standards and Technology. (2020). Workforce framework for cybersecurity (NICE Framework) (NIST SP 800-181 Rev. 1). https://doi.org/10.6028/NIST.SP.800-181r1
